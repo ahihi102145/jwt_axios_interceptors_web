@@ -8,7 +8,7 @@ import Zoom from '@mui/material/Zoom'
 import Alert from '@mui/material/Alert'
 import { useForm } from 'react-hook-form'
 import Typography from '@mui/material/Typography'
-import TrungQuanDevIcon from '../assets/trungquandev-logo.png'
+// import TrungQuanDevIcon from '../assets/trungquandev-logo.png'
 import authorizedAxiosInstance from '~/utils/authorizedAxios'
 // import { toast } from 'react-toastify'
 import { API_ROOT } from '~/utils/constants'
@@ -30,9 +30,9 @@ function Login() {
      //them phan kien thuc Custom hook: useLocalStorage : https://usehooks.com/uselocalstorage
      localStorage.setItem('accessToken', res.data.accessToken)
       localStorage.setItem('refreshToken', res.data.refreshToken)
-       localStorage.setItem('userInfo',JSON.stringify(userInfo))
+       localStorage.setItem('userInfo', JSON.stringify(userInfo))
 
-       // điều huoớng về trang chủ sau khi đăng nhập thành công
+       // điều hướng về trang chủ sau khi đăng nhập thành công
        navigate('/dashboard')
 
   }
@@ -53,12 +53,12 @@ function Login() {
         <Zoom in={true} style={{ transitionDelay: '200ms' }}>
           <MuiCard sx={{ minWidth: 380, maxWidth: 380, marginTop: '6em', p: '0.5em 0', borderRadius: 2 }}>
             <Box sx={{ width: '70px', bgcolor: 'white', margin: '0 auto' }}>
-              <img src={TrungQuanDevIcon} alt='trungquandev' width='100%' />
+              {/* <img src={TrungQuanDevIcon} alt='trungquandev' width='100%' /> */}
             </Box>
             <Box sx={{ display: 'flex', justifyContent: 'center', color: theme => theme.palette.grey[500] }}>
               <Box>
-                <Typography>Hint: trungquandev.official@gmail.com</Typography>
-                <Typography>Pass: trungquandev@123</Typography>
+                <Typography>Hint: vectordev@gmail.com</Typography>
+                <Typography>Pass: vector8989@</Typography>
               </Box>
             </Box>
             <Box sx={{ padding: '0 1em 1em 1em' }}>
